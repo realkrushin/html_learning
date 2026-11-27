@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<!-- saved from url=(0065)file:///C:/Users/realk/Downloads/ENGLISH_GRAMMAR_TEST_GRADED.html -->
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SN Public School - Class 4 English Grammar</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: Arial, "Noto Sans Devanagari", sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+            color: #222
+        }
+
+        .toolbar {
+            max-width: 850px;
+            margin: 0 auto 15px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap
+        }
+
+        button {
+            border: 0;
+            border-radius: 5px;
+            padding: 11px 18px;
+            background: #1f3a60;
+            color: white;
+            font-weight: 600;
+            cursor: pointer
+        }
+
+        .tab {
+            background: #d1d8e0;
+            color: #222;
+            flex: 1
+        }
+
+        .tab.active {
+            background: #1f3a60;
+            color: #fff
+        }
+
+        .sheet {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 30px 42px;
+            box-shadow: 0 4px 15px #0001;
+            display: none
+        }
+
+        .sheet.active {
+            display: block
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #1f3a60;
+            padding-bottom: 10px
+        }
+
+        .header h1 {
+            color: #1f3a60;
+            margin: 0;
+            font-size: 26px
+        }
+
+        .header h3 {
+            margin: 7px 0;
+            font-size: 17px
+        }
+
+        .meta,
+        .student {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 14px;
+            margin-top: 14px
+        }
+
+        .student {
+            padding: 12px 0;
+            border-bottom: 1px dashed #aaa;
+            margin-bottom: 14px
+        }
+
+        .bar {
+            background: #e9ecef;
+            border-left: 5px solid #1f3a60;
+            padding: 7px 12px;
+            margin: 17px 0 10px;
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 14px
+        }
+
+        ol {
+            padding-left: 25px;
+            margin: 7px 0
+        }
+
+        li {
+            font-size: 14px;
+            margin-bottom: 10px;
+            line-height: 1.55;
+            break-inside: avoid
+        }
+
+        .options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3px 10px;
+            margin: 4px 0 0 8px;
+            font-size: 13px
+        }
+
+        .match {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px
+        }
+
+        .match td {
+            padding: 5px
+        }
+
+        .field {
+            width: 100%;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+            padding: 8px;
+            font: inherit;
+            margin: 5px 0 12px
+        }
+
+        .answerlabel {
+            font-size: 14px;
+            font-weight: bold;
+            margin-top: 10px
+        }
+
+        .grid5 {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px
+        }
+
+        .printbar {
+            text-align: center;
+            margin-top: 20px
+        }
+
+        @page {
+            size: A4;
+            margin: 13mm
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white
+            }
+
+            .toolbar,
+            .printbar {
+                display: none !important
+            }
+
+            .sheet {
+                display: none !important;
+                max-width: none;
+                padding: 0;
+                box-shadow: none
+            }
+
+            .sheet.print-target {
+                display: block !important
+            }
+
+            .bar {
+                background: #e9ecef !important;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact
+            }
+
+            li,
+            .bar,
+            .answerlabel {
+                break-inside: avoid
+            }
+
+            textarea {
+                resize: none
+            }
+        }
+    </style>
+    <style id="shared-exam-layout">
+        @media screen {
+            :root { --primary: #1f3a60; --secondary: #e9ecef; }
+            * { box-sizing: border-box; }
+            body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, 'Noto Sans Devanagari', sans-serif; background: #f4f6f9; margin: 0; padding: 20px; color: #222; }
+            .tabs-container, .toolbar { max-width: 850px; margin: 0 auto 15px; display: flex; gap: 10px; }
+            .tab-btn, .tab { flex: 1; padding: 12px 20px; border: 0; border-radius: 6px 6px 0 0; background: #d1d8e0; color: #333; font-size: 15px; font-weight: 600; cursor: pointer; transition: background-color .2s ease, color .2s ease; }
+            .tab-btn:hover, .tab:hover { background: #c0cad5; }
+            .tab-btn.active, .tab.active { background: #fff; color: var(--primary); border-top: 4px solid var(--primary); }
+            .page-sheet, .sheet { max-width: 850px; margin: 0 auto; padding: 35px 45px; border: 1px solid #ddd; background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,.08); display: none; }
+            .page-sheet.active, .sheet.active { display: block; }
+            .school-header, .header { margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid var(--primary); text-align: center; }
+            .school-header h1, .header h1 { margin: 0; color: var(--primary); font-size: 26px; letter-spacing: .5px; text-transform: uppercase; }
+            .school-header h3, .header h3 { margin: 4px 0; color: #555; font-size: 16px; font-weight: 500; }
+            .meta-row, .meta { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; font-size: 14px; font-weight: bold; }
+            .student-strip, .student { display: flex; flex-wrap: wrap; gap: 20px; margin: 0 0 25px; padding: 0 0 12px; border-bottom: 1px dashed #aaa; font-size: 14px; }
+            .student-strip label, .student label { font-weight: bold; }
+            .section-bar, .bar { display: flex; justify-content: space-between; gap: 10px; margin: 22px 0 12px; padding: 8px 12px; border-left: 5px solid var(--primary); background: var(--secondary); font-size: 14px; font-weight: bold; }
+            ol { margin: 8px 0; padding-left: 22px; }
+            li { margin-bottom: 14px; font-size: 14.5px; line-height: 1.6; }
+            .options-grid, .options { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 6px 0 0; padding-left: 10px; font-size: 13.5px; }
+            .hint-box { margin: 8px 0; padding: 8px; border: 1px dashed #777; background: #fafafa; font-size: 13px; font-style: italic; text-align: center; }
+            .blank-line { display: inline-block; width: 140px; border-bottom: 1px solid #000; }
+            .match-tbl, .match { width: 100%; border-collapse: collapse; font-size: 14px; }
+            .match-tbl td, .match-tbl th, .match td, .match th { padding: 8px; border: 1px solid #ddd; text-align: left; }
+            .answer-group { margin-bottom: 18px; }
+            .answer-group label, .answerlabel { display: block; margin-bottom: 5px; font-size: 14px; font-weight: 600; }
+            .answer-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 15px; }
+            .answer-grid label { display: block; font-size: 14px; font-weight: 600; }
+            .ans-field, .field { width: 100%; margin: 0; padding: 9px 10px; border: 1px solid #bbb; border-radius: 4px; background: #fff; font-family: inherit; font-size: 14px; transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+            .ans-field:focus, .field:focus { position: relative; z-index: 1; transform: translateY(-2px); border-color: var(--primary); outline: none; box-shadow: 0 7px 16px rgba(31,58,96,.2); }
+            textarea.ans-field, textarea.field { min-height: 75px; resize: vertical; }
+            .action-bar, .printbar { margin-top: 25px; text-align: center; }
+            .print-btn { padding: 11px 22px; border: 0; border-radius: 4px; background: var(--primary); color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; }
+            .print-btn:hover { opacity: .9; }
+        }
+        @media screen and (max-width: 650px) {
+            body { padding: 10px; }
+            .page-sheet, .sheet { padding: 20px 15px; }
+            .school-header h1, .header h1 { font-size: 21px; }
+            .meta-row, .meta { flex-wrap: wrap; gap: 8px; }
+            .student-strip, .student { flex-direction: column; gap: 12px; }
+            .tabs-container, .toolbar { flex-wrap: wrap; }
+            .tab-btn, .tab { min-width: 150px; }
+            .options-grid, .options { grid-template-columns: 1fr; }
+            .answer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media print {
+            @page { size: A4; margin: 12mm; }
+            body { background: #fff; margin: 0; padding: 0; }
+            .tabs-container, .action-bar, .printbar, .eval-btn, .reset-eval-btn { display: none !important; }
+            .page-sheet { display: none !important; width: 100%; max-width: 100%; margin: 0; padding: 0; border: 0; box-shadow: none; }
+            .page-sheet.active { display: block !important; }
+            .school-header, .student-strip, .section-bar, .answer-group, li, tr { break-inside: avoid; page-break-inside: avoid; }
+            .section-bar { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+            input, textarea, select { color: #000 !important; background: #fff !important; }
+            textarea { resize: none; overflow: visible; }
+            .ans-field { border: 1px solid #777; }
+            .score-summary-box.active { display: block !important; break-inside: avoid; }
+        }
+    </style>
+    <style id="auto-grading-styles">
+        .ans-correct {
+            border: 2px solid #28a745 !important;
+            background-color: #e8f5e9 !important;
+            color: #155724 !important;
+        }
+
+        .ans-incorrect {
+            border: 2px solid #dc3545 !important;
+            background-color: #ffebee !important;
+            color: #721c24 !important;
+        }
+
+        .score-summary-box {
+            margin: 20px 0;
+            padding: 18px 22px;
+            background: #f8f9fa;
+            border: 2px solid #1f3a60;
+            border-left: 6px solid #1f3a60;
+            border-radius: 6px;
+            font-size: 15px;
+            line-height: 1.7;
+            display: none;
+        }
+
+        .score-summary-box.active {
+            display: block;
+        }
+
+        .eval-btn {
+            background-color: #28a745 !important;
+            color: white !important;
+            border: none;
+            padding: 11px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        .eval-btn:hover {
+            background-color: #218838 !important;
+        }
+
+        .reset-eval-btn {
+            background-color: #6c757d !important;
+            color: white !important;
+            border: none;
+            padding: 11px 18px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        .feedback-badge {
+            display: block;
+            font-size: 12px;
+            margin-top: 3px;
+            font-weight: bold;
+        }
+
+        .feedback-badge.correct {
+            color: #28a745;
+        }
+
+        .feedback-badge.wrong {
+            color: #dc3545;
+        }
+
+        @media print {
+
+            .eval-btn,
+            .reset-eval-btn {
+                display: none !important;
+            }
+
+            .score-summary-box.active {
+                display: block !important;
+                break-inside: avoid;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav class="tabs-container">
+        <button class="tab-btn active" onclick="switchPage('question-page', this)">Page 1: Question Paper</button>
+        <button class="tab-btn" onclick="switchPage('answer-page', this)">Page 2: Answer Sheet</button>
+    </nav>
+    <main id="question-page" class="page-sheet active">
+        <header class="school-header">
+            <h1>SN PUBLIC SCHOOL</h1>
+            <h3>Annual Evaluation Test • English Grammar</h3>
+            <div class="meta-row"><span>Class: 4</span><span>Time: 1 Hour</span><span>Max Marks: 40</span></div>
+        </header>
+        <div class="student-strip"><span>Name: ________________________</span><span>Roll No: __________</span><span>Section:
+                ________</span></div>
+        <div class="section-bar"><span>Section A: Choose the Correct Answer</span><span>(5 Marks)</span></div>
+        <ol>
+            <li>Which word is a noun?<div class="options-grid"><span>A) Quickly</span><span>B) Garden</span><span>C)
+                        Beautiful</span><span>D) Run</span></div>
+            </li>
+            <li>Choose the correct pronoun: Riya is kind. ___ helps everyone.<div class="options-grid"><span>A)
+                        He</span><span>B) She</span><span>C) It</span><span>D) They</span></div>
+            </li>
+            <li>What is the plural of child?<div class="options-grid"><span>A) Childs</span><span>B) Children</span><span>C)
+                        Childes</span><span>D) Childrens</span></div>
+            </li>
+            <li>Which word is an adjective?<div class="options-grid"><span>A) Blue</span><span>B) Jump</span><span>C)
+                        Under</span><span>D) Slowly</span></div>
+            </li>
+            <li>Choose the correct article: ___ apple a day.<div class="options-grid"><span>A) A</span><span>B)
+                        An</span><span>C) The</span><span>D) No article</span></div>
+            </li>
+        </ol>
+        <div class="section-bar"><span>Section B: Fill in the Blanks</span><span>(5 Marks)</span></div>
+        <ol>
+            <li>The past tense of go is __________.</li>
+            <li>There __________ five birds on the tree. (is/are)</li>
+            <li>The opposite of happy is __________.</li>
+            <li>A sentence begins with a __________ letter.</li>
+            <li>The plural of box is __________.</li>
+        </ol>
+        <div class="section-bar"><span>Section C: True or False</span><span>(5 Marks)</span></div>
+        <ol>
+            <li>A verb shows an action.</li>
+            <li>The word “beautiful” is a pronoun.</li>
+            <li>“I” is always written as a capital letter.</li>
+            <li>“Cats” is a singular noun.</li>
+            <li>A question ends with a question mark.</li>
+        </ol>
+        <div class="section-bar"><span>Section D: Match the Columns</span><span>(5 Marks)</span></div>
+        <table class="match-tbl">
+            <tbody>
+                <tr>
+                    <td>1. Noun</td>
+                    <td>[ &nbsp;&nbsp; ]</td>
+                    <td>A. Action word</td>
+                </tr>
+                <tr>
+                    <td>2. Verb</td>
+                    <td>[ &nbsp;&nbsp; ]</td>
+                    <td>B. Describing word</td>
+                </tr>
+                <tr>
+                    <td>3. Adjective</td>
+                    <td>[ &nbsp;&nbsp; ]</td>
+                    <td>C. Naming word</td>
+                </tr>
+                <tr>
+                    <td>4. Pronoun</td>
+                    <td>[ &nbsp;&nbsp; ]</td>
+                    <td>D. Joins words</td>
+                </tr>
+                <tr>
+                    <td>5. Conjunction</td>
+                    <td>[ &nbsp;&nbsp; ]</td>
+                    <td>E. Replaces a noun</td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="section-bar"><span>Section E: Short Answer Questions</span><span>(10 Marks)</span></div>
+        <ol>
+            <li>Write two common nouns and two proper nouns.</li>
+            <li>Change into plural: leaf, baby, mango, tooth.</li>
+            <li>Write the past tense of: eat, play, see, write.</li>
+            <li>Underline the adjective: The little girl has a red bag.</li>
+            <li>Rearrange the words: school / every / I / day / go / to.</li>
+        </ol>
+        <div class="section-bar"><span>Section F: Long Answer Questions</span><span>(10 Marks)</span></div>
+        <ol>
+            <li>Write five sentences about your school. Use correct punctuation.</li>
+            <li>Read the passage and answer the questions: “Mina has a small garden. She waters the plants every
+                morning. Two butterflies visit her flowers.” (a) Who has a garden? (b) When does she water the plants?
+                (c) How many butterflies visit? (d) Write one noun from the passage. (e) Write one verb from the
+                passage.</li>
+        </ol>
+        <div class="action-bar"><button class="print-btn" onclick="window.print()">Print Question Paper</button></div>
+    </main>
+    <main id="answer-page" class="page-sheet">
+        <header class="school-header">
+            <h1>SN PUBLIC SCHOOL</h1>
+            <h3>Student Answer Sheet • English Grammar</h3>
+            <div class="meta-row"><span>Class: 4</span><span>Time: 1 Hour</span><span>Max Marks: 40</span></div>
+        </header>
+        <div class="student-strip"><div><label>Name:</label> <input class="input-line" placeholder="Student name"></div><div><label>Roll No:</label> <input class="input-line" placeholder="Roll number"></div>
+            <div><label>Section:</label> <input class="input-line" placeholder="Section"></div></div>
+        <div class="section-bar"><span>Section A: Choose the Correct Answer</span><span>(5 Marks)</span></div>
+        <div class="answer-grid">
+            <div class="answer-group"><label>Question 1</label><input class="ans-field" aria-label="Answer 1-1" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 2</label><input class="ans-field" aria-label="Answer 1-2" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 3</label><input class="ans-field" aria-label="Answer 1-3" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 4</label><input class="ans-field" aria-label="Answer 1-4" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 5</label><input class="ans-field" aria-label="Answer 1-5" placeholder="Answer"></div>
+        </div>
+        <div class="section-bar"><span>Section B: Fill in the Blanks</span><span>(5 Marks)</span></div>
+        <div class="answer-grid">
+            <div class="answer-group"><label>Question 1</label><input class="ans-field" aria-label="Answer 2-1" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 2</label><input class="ans-field" aria-label="Answer 2-2" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 3</label><input class="ans-field" aria-label="Answer 2-3" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 4</label><input class="ans-field" aria-label="Answer 2-4" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 5</label><input class="ans-field" aria-label="Answer 2-5" placeholder="Answer"></div>
+        </div>
+        <div class="section-bar"><span>Section C: True or False</span><span>(5 Marks)</span></div>
+        <div class="answer-grid">
+            <div class="answer-group"><label>Question 1</label><input class="ans-field" aria-label="Answer 3-1" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 2</label><input class="ans-field" aria-label="Answer 3-2" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 3</label><input class="ans-field" aria-label="Answer 3-3" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 4</label><input class="ans-field" aria-label="Answer 3-4" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 5</label><input class="ans-field" aria-label="Answer 3-5" placeholder="Answer"></div>
+        </div>
+        <div class="section-bar"><span>Section D: Match the Columns</span><span>(5 Marks)</span></div>
+        <div class="answer-grid">
+            <div class="answer-group"><label>Question 1</label><input class="ans-field" aria-label="Answer 4-1" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 2</label><input class="ans-field" aria-label="Answer 4-2" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 3</label><input class="ans-field" aria-label="Answer 4-3" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 4</label><input class="ans-field" aria-label="Answer 4-4" placeholder="Answer"></div>
+            <div class="answer-group"><label>Question 5</label><input class="ans-field" aria-label="Answer 4-5" placeholder="Answer"></div>
+        </div>
+        <div class="section-bar"><span>Section E: Short Answer Questions</span><span>(10 Marks)</span></div>
+        <div class="answer-group"><label>Q1. Write two common nouns and two proper nouns.</label><textarea class="ans-field" rows="3"
+            placeholder="Write your answer..."></textarea></div>
+        <div class="answer-group"><label>Q2. Change into plural: leaf, baby, mango, tooth.</label><textarea class="ans-field" rows="3"
+            placeholder="Write your answer..."></textarea></div>
+        <div class="answer-group"><label>Q3. Write the past tense of: eat, play, see, write.</label><textarea class="ans-field" rows="3"
+            placeholder="Write your answer..."></textarea></div>
+        <div class="answer-group"><label>Q4. Underline the adjective: The little girl has a red bag.</label><textarea class="ans-field"
+            rows="3" placeholder="Write your answer..."></textarea></div>
+        <div class="answer-group"><label>Q5. Rearrange the words: school / every / I / day / go / to.</label><textarea class="ans-field"
+            rows="3" placeholder="Write your answer..."></textarea></div>
+        <div class="section-bar"><span>Section F: Long Answer Questions</span><span>(10 Marks)</span></div>
+        <div class="answer-group"><label>Q1. Write five sentences about your school. Use correct punctuation.</label><textarea
+            class="ans-field" rows="5" placeholder="Write your answer..."></textarea></div>
+        <div class="answer-group"><label>Q2. Read the passage and answer the questions: “Mina has a small garden. She waters the
+            plants every morning. Two butterflies visit her flowers.” (a) Who has a garden? (b) When does she water the
+            plants? (c) How many butterflies visit? (d) Write one noun from the passage. (e) Write one verb from the
+            passage.</label><textarea class="ans-field" rows="5" placeholder="Write your answer..."></textarea></div>
+        <div id="scoreBox" class="score-summary-box"></div>
+        <div class="action-bar"><button class="print-btn" onclick="window.print()">Print Answer Sheet</button></div>
+    </main>
+        <script>function switchPage(pageId, button) { document.querySelectorAll('.page-sheet').forEach(page => page.classList.remove('active')); document.querySelectorAll('.tab-btn').forEach(tab => tab.classList.remove('active')); document.getElementById(pageId).classList.add('active'); button.classList.add('active'); }</script>
+    <script id="auto-grading-script">
+        (function () {
+            const examConfig = { "out_name": "ENGLISH_GRAMMAR_TEST_GRADED.html", "pos_mark": 1.0, "neg_mark": 0.25, "short_pos": 2.0, "short_neg": 0.5, "long_pos": 5.0, "long_neg": 1.0, "obj_answers": [["b", "garden"], ["b", "she"], ["b", "children"], ["a", "blue"], ["b", "an"], ["went"], ["are"], ["sad", "unhappy"], ["capital"], ["boxes"], ["true", "t"], ["false", "f"], ["true", "t"], ["false", "f"], ["true", "t"], ["c"], ["a"], ["b"], ["e"], ["d"]], "subj_keywords": [["boy", "girl", "city", "school", "book", "dog", "india", "delhi", "ram", "riya", "ganga", "monday"], ["leaves", "babies", "mangoes", "teeth"], ["ate", "played", "saw", "wrote"], ["little", "red"], ["i go to school every day"], ["school", "teacher", "class", "learn", "play", "student"], ["mina", "morning", "two", "2", "garden", "plants", "flowers", "butterflies", "waters", "visit", "has"]] };
+            const containerId = "answer-page";
+
+            window.checkAnswersAndScore = function () {
+                const container = document.getElementById(containerId);
+                if (!container) return;
+
+                // Collect all answer fields (skipping student info fields in .student-strip or .student)
+                const allInputs = Array.from(container.querySelectorAll('input, select, textarea')).filter(el => {
+                    return !el.closest('.student-strip') && !el.closest('.student');
+                });
+
+                const objFields = allInputs.filter(el => el.tagName.toLowerCase() !== 'textarea');
+                const subjFields = allInputs.filter(el => el.tagName.toLowerCase() === 'textarea');
+
+                let totalScore = 0;
+                let maxTotalMarks = (examConfig.obj_answers.length * examConfig.pos_mark) +
+                    (5 * examConfig.short_pos) +
+                    ((examConfig.subj_keywords.length > 5 ? (examConfig.subj_keywords.length - 5) : 0) * examConfig.long_pos);
+
+                let correctCount = 0;
+                let wrongCount = 0;
+                let unattemptedCount = 0;
+                let positiveEarned = 0;
+                let negativeDeducted = 0;
+
+                // Clear old badges
+                container.querySelectorAll('.feedback-badge').forEach(b => b.remove());
+
+                // 1. Evaluate Objective Questions (Sections A, B, C, D)
+                objFields.forEach((field, idx) => {
+                    if (idx >= examConfig.obj_answers.length) return;
+                    const validAnswers = examConfig.obj_answers[idx].map(a => a.toLowerCase().trim());
+                    const userVal = (field.value || '').toLowerCase().trim().replace(/[().]/g, '');
+
+                    field.classList.remove('ans-correct', 'ans-incorrect');
+
+                    const badge = document.createElement('span');
+                    badge.className = 'feedback-badge';
+
+                    if (!userVal) {
+                        unattemptedCount++;
+                        return;
+                    }
+
+                    // Check match
+                    let isCorrect = validAnswers.includes(userVal);
+                    if (!isCorrect && validAnswers[0].length === 1 && userVal.length > 1) {
+                        // Handle cases like "A) Monitor" or "Option A"
+                        if (userVal.startsWith(validAnswers[0] + ' ')) isCorrect = true;
+                    }
+
+                    if (isCorrect) {
+                        correctCount++;
+                        totalScore += examConfig.pos_mark;
+                        positiveEarned += examConfig.pos_mark;
+                        field.classList.add('ans-correct');
+                        badge.classList.add('correct');
+                        badge.textContent = '✓ सही (+' + examConfig.pos_mark + ')';
+                    } else {
+                        wrongCount++;
+                        totalScore -= examConfig.neg_mark;
+                        negativeDeducted += examConfig.neg_mark;
+                        field.classList.add('ans-incorrect');
+                        badge.classList.add('wrong');
+                        badge.textContent = '✗ गलत (-' + examConfig.neg_mark + ') | सही उत्तर: ' + examConfig.obj_answers[idx][0].toUpperCase();
+                    }
+                    field.parentNode.appendChild(badge);
+                });
+
+                // 2. Evaluate Subjective Questions (Sections E & F)
+                subjFields.forEach((field, idx) => {
+                    if (idx >= examConfig.subj_keywords.length) return;
+                    const keywords = examConfig.subj_keywords[idx].map(k => k.toLowerCase().trim());
+                    const userVal = (field.value || '').toLowerCase().trim();
+
+                    const isLong = idx >= 5;
+                    const posM = isLong ? examConfig.long_pos : examConfig.short_pos;
+                    const negM = isLong ? examConfig.long_neg : examConfig.short_neg;
+
+                    field.classList.remove('ans-correct', 'ans-incorrect');
+
+                    const badge = document.createElement('span');
+                    badge.className = 'feedback-badge';
+
+                    if (!userVal) {
+                        unattemptedCount++;
+                        return;
+                    }
+
+                    // Check if at least one expected keyword is present
+                    const matchedKeywords = keywords.filter(kw => userVal.includes(kw));
+
+                    if (matchedKeywords.length > 0) {
+                        correctCount++;
+                        totalScore += posM;
+                        positiveEarned += posM;
+                        field.classList.add('ans-correct');
+                        badge.classList.add('correct');
+                        badge.textContent = '✓ सही (+' + posM + ' Marks)';
+                    } else {
+                        wrongCount++;
+                        totalScore -= negM;
+                        negativeDeducted += negM;
+                        field.classList.add('ans-incorrect');
+                        badge.classList.add('wrong');
+                        badge.textContent = '✗ गलत उत्तर (-' + negM + ' Marks कटे)';
+                    }
+                    field.parentNode.appendChild(badge);
+                });
+
+                const scoreBox = document.getElementById('scoreBox');
+                if (scoreBox) {
+                    scoreBox.classList.add('active');
+                    scoreBox.innerHTML = `
+                <div style="font-size:18px; font-weight:bold; color:#1f3a60; margin-bottom:8px;">
+                    📊 परीक्षा परिणाम (Auto-Evaluation & Negative Marking Report)
+                </div>
+                <div>✅ <b>सही उत्तर (Correct):</b> ${correctCount} &nbsp;(प्राप्त अंक: <span style="color:#28a745;font-weight:bold;">+${positiveEarned.toFixed(2)}</span>)</div>
+                <div>❌ <b>गलत उत्तर (Wrong):</b> ${wrongCount} &nbsp;(कटे हुए अंक / Negative Marking: <span style="color:#dc3545;font-weight:bold;">-${negativeDeducted.toFixed(2)}</span>)</div>
+                <div>⚪ <b>छोड़े गए प्रश्न (Unattempted):</b> ${unattemptedCount} &nbsp;(0 अंक)</div>
+                <hr style="border:0; border-top:1px solid #ccc; margin:10px 0;">
+                <div style="font-size:18px;">
+                    🎯 <b>कुल प्राप्त अंक (Final Net Score): <span style="color:#1f3a60;">${totalScore.toFixed(2)} / ${maxTotalMarks}</span></b>
+                </div>
+            `;
+                    scoreBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            };
+
+            window.resetEvaluation = function () {
+                const container = document.getElementById(containerId);
+                if (!container) return;
+                container.querySelectorAll('.ans-correct, .ans-incorrect').forEach(el => {
+                    el.classList.remove('ans-correct', 'ans-incorrect');
+                });
+                container.querySelectorAll('.feedback-badge').forEach(b => b.remove());
+                const scoreBox = document.getElementById('scoreBox');
+                if (scoreBox) {
+                    scoreBox.classList.remove('active');
+                    scoreBox.innerHTML = '';
+                }
+            };
+
+            // Inject buttons and scoreBox on DOM load
+            function initGradingUI() {
+                const container = document.getElementById(containerId);
+                if (!container) return;
+
+                const actionBar = container.querySelector('.action-bar');
+                if (!actionBar) return;
+
+                if (!container.querySelector('#scoreBox')) {
+                    const scoreBox = document.createElement('div');
+                    scoreBox.id = 'scoreBox';
+                    scoreBox.className = 'score-summary-box';
+                    actionBar.parentNode.insertBefore(scoreBox, actionBar);
+                }
+
+                let evalBtn = actionBar.querySelector('.eval-btn');
+                if (!evalBtn) {
+                    evalBtn = document.createElement('button');
+                    actionBar.insertBefore(evalBtn, actionBar.firstChild);
+                }
+                evalBtn.type = 'button';
+                evalBtn.className = 'eval-btn';
+                evalBtn.textContent = '✓ उत्तर जाँचें (Check Score)';
+                evalBtn.onclick = window.checkAnswersAndScore;
+
+                let resetBtn = actionBar.querySelector('.reset-eval-btn');
+                if (!resetBtn) {
+                    resetBtn = document.createElement('button');
+                    actionBar.insertBefore(resetBtn, evalBtn.nextSibling);
+                }
+                resetBtn.type = 'button';
+                resetBtn.className = 'reset-eval-btn';
+                resetBtn.textContent = '↺ रीसेट (Reset Check)';
+                resetBtn.onclick = window.resetEvaluation;
+
+                actionBar.insertBefore(evalBtn, actionBar.firstChild);
+                actionBar.insertBefore(resetBtn, evalBtn.nextSibling);
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initGradingUI);
+            } else {
+                initGradingUI();
+            }
+        })();
+    </script>
+
+</body>
+
+</html>
