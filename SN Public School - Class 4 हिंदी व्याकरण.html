@@ -144,24 +144,24 @@
                     padding:0;
                     background:white
                 }
-                .toolbar,.printbar {
+                .tabs-container,.action-bar {
                     display:none!important
                 }
-                .sheet {
+                .page-sheet {
                     display:none!important;
                     max-width:none;
                     padding:0;
                     box-shadow:none
                 }
-                .sheet.print-target {
+                .page-sheet.active {
                     display:block!important
                 }
-                .bar {
+                .section-bar {
                     background:#e9ecef!important;
                     print-color-adjust:exact;
                     -webkit-print-color-adjust:exact
                 }
-                li,.bar,.answerlabel {
+                li,.section-bar,.answer-group {
                     break-inside:avoid
                 }
                 textarea {
@@ -467,25 +467,20 @@
         </style>
     </head>
     <body>
-        <nav class="toolbar">
-            <button class="tab active" onclick="show('paper',this)">Question Paper
+        <nav class="tabs-container">
+            <button class="tab-btn active" onclick="switchPage('question-page',this)">Page 1: Question Paper
             
             
             
             </button>
-            <button class="tab" onclick="show('answers',this)">Answer Sheet
-            
-            
-            
-            </button>
-            <button onclick="printPage()">Print / Save PDF
+            <button class="tab-btn" onclick="switchPage('answer-page',this)">Page 2: Answer Sheet
             
             
             
             </button>
         </nav>
-        <main id="paper" class="sheet active">
-            <header class="header">
+        <main id="question-page" class="page-sheet active">
+            <header class="school-header">
                 <h1>SN PUBLIC SCHOOL
                 
                 
@@ -496,18 +491,18 @@
                 
                 
                 </h3>
-                <div class="meta"><span>Class: 4</span><span>Time: 1 Hour</span><span>Max Marks: 40</span>
+                <div class="meta-row"><span>Class: 4</span><span>Time: 1 Hour</span><span>Max Marks: 40</span>
                 
                 
                 
                 </div>
             </header>
-            <div class="student"><span>Name: ________________________</span><span>Roll No: __________</span><span>Section: ________</span>
+            <div class="student-strip"><span>Name: ________________________</span><span>Roll No: __________</span><span>Section: ________</span>
             
             
             
             </div>
-            <div class="bar"><span>खंड A: सही विकल्प चुनिए</span><span>(5 Marks)</span>
+            <div class="section-bar"><span>खंड A: सही विकल्प चुनिए</span><span>(5 Marks)</span>
             
             
             
@@ -517,7 +512,7 @@
                     
                     
                     
-                    <div class="options"><span>A) संज्ञा</span><span>B) सर्वनाम</span><span>C) क्रिया</span><span>D) विशेषण</span>
+                    <div class="options-grid"><span>A) संज्ञा</span><span>B) सर्वनाम</span><span>C) क्रिया</span><span>D) विशेषण</span>
                     
                     
                     
@@ -527,7 +522,7 @@
                     
                     
                     
-                    <div class="options"><span>A) क्रिया</span><span>B) सर्वनाम</span><span>C) संज्ञा</span><span>D) विशेषण</span>
+                    <div class="options-grid"><span>A) क्रिया</span><span>B) सर्वनाम</span><span>C) संज्ञा</span><span>D) विशेषण</span>
                     
                     
                     
@@ -537,7 +532,7 @@
                     
                     
                     
-                    <div class="options"><span>A) सुंदर</span><span>B) बुरा</span><span>C) मीठा</span><span>D) बड़ा</span>
+                    <div class="options-grid"><span>A) सुंदर</span><span>B) बुरा</span><span>C) मीठा</span><span>D) बड़ा</span>
                     
                     
                     
@@ -547,7 +542,7 @@
                     
                     
                     
-                    <div class="options"><span>A) लड़कों</span><span>B) लड़कियाँ</span><span>C) लड़का</span><span>D) लड़की</span>
+                    <div class="options-grid"><span>A) लड़कों</span><span>B) लड़कियाँ</span><span>C) लड़का</span><span>D) लड़की</span>
                     
                     
                     
@@ -557,14 +552,14 @@
                     
                     
                     
-                    <div class="options"><span>A) संज्ञा</span><span>B) क्रिया</span><span>C) सर्वनाम</span><span>D) विराम चिह्न</span>
+                    <div class="options-grid"><span>A) संज्ञा</span><span>B) क्रिया</span><span>C) सर्वनाम</span><span>D) विराम चिह्न</span>
                     
                     
                     
                     </div>
                 </li>
             </ol>
-            <div class="bar"><span>खंड B: रिक्त स्थान भरिए</span><span>(5 Marks)</span>
+            <div class="section-bar"><span>खंड B: रिक्त स्थान भरिए</span><span>(5 Marks)</span>
             
             
             
@@ -596,7 +591,7 @@
                 
                 </li>
             </ol>
-            <div class="bar"><span>खंड C: सही या गलत लिखिए</span><span>(5 Marks)</span>
+            <div class="section-bar"><span>खंड C: सही या गलत लिखिए</span><span>(5 Marks)</span>
             
             
             
@@ -628,12 +623,12 @@
                 
                 </li>
             </ol>
-            <div class="bar"><span>खंड D: सही मिलान कीजिए</span><span>(5 Marks)</span>
+            <div class="section-bar"><span>खंड D: सही मिलान कीजिए</span><span>(5 Marks)</span>
             
             
             
             </div>
-            <table class="match">
+            <table class="match-tbl">
                 <tbody>
                     <tr>
                         <td>1. संज्ञा
@@ -722,7 +717,7 @@
                     </tr>
                 </tbody>
             </table>
-            <div class="bar"><span>खंड E: लघु उत्तरीय प्रश्न</span><span>(10 Marks)</span>
+            <div class="section-bar"><span>खंड E: लघु उत्तरीय प्रश्न</span><span>(10 Marks)</span>
             
             
             
@@ -754,7 +749,7 @@
                 
                 </li>
             </ol>
-            <div class="bar"><span>खंड F: दीर्घ उत्तरीय प्रश्न</span><span>(10 Marks)</span>
+            <div class="section-bar"><span>खंड F: दीर्घ उत्तरीय प्रश्न</span><span>(10 Marks)</span>
             
             
             
@@ -771,16 +766,16 @@
                 
                 </li>
             </ol>
-            <div class="printbar">
-                <button onclick="printPage()">Print Question Paper
+            <div class="action-bar">
+                <button class="print-btn" onclick="window.print()">Print Question Paper
                 
                 
                 
                 </button>
             </div>
         </main>
-        <main id="answers" class="sheet">
-            <header class="header">
+        <main id="answer-page" class="page-sheet">
+            <header class="school-header">
                 <h1>SN PUBLIC SCHOOL
                 
                 
@@ -791,105 +786,80 @@
                 
                 
                 </h3>
-                <div class="meta"><span>Class: 4</span><span>Time: 1 Hour</span><span>Max Marks: 40</span>
+                <div class="meta-row"><span>Class: 4</span><span>Time: 1 Hour</span><span>Max Marks: 40</span>
                 
                 
                 
                 </div>
             </header>
-            <div class="student">Name: <input placeholder="Student name"> Roll No: <input placeholder="Roll number"> Section: <input placeholder="Section">
+            <div class="student-strip">
+                <div><label>Name:</label> <input class="input-line" placeholder="Student name"></div>
+                <div><label>Roll No:</label> <input class="input-line" placeholder="Roll number"></div>
+                <div><label>Section:</label> <input class="input-line" placeholder="Section"></div>
             
             
             
             </div>
-            <div class="bar"><span>खंड A: सही विकल्प चुनिए</span><span>(5 Marks)</span>
+            <div class="section-bar"><span>खंड A: सही विकल्प चुनिए</span><span>(5 Marks)</span>
             
             
             
             </div>
-            <div class="grid5"><label class="answerlabel">Q1<input class="field" aria-label="Answer 1-1" placeholder="Answer"></label><label class="answerlabel">Q2<input class="field" aria-label="Answer 1-2" placeholder="Answer"></label><label class="answerlabel">Q3<input class="field" aria-label="Answer 1-3" placeholder="Answer"></label><label class="answerlabel">Q4<input class="field" aria-label="Answer 1-4" placeholder="Answer"></label><label class="answerlabel">Q5<input class="field" aria-label="Answer 1-5" placeholder="Answer"></label>
+            <div class="answer-grid"><div class="answer-group"><label>Question 1</label><input class="ans-field" aria-label="Answer 1-1" placeholder="Answer"></div><div class="answer-group"><label>Question 2</label><input class="ans-field" aria-label="Answer 1-2" placeholder="Answer"></div><div class="answer-group"><label>Question 3</label><input class="ans-field" aria-label="Answer 1-3" placeholder="Answer"></div><div class="answer-group"><label>Question 4</label><input class="ans-field" aria-label="Answer 1-4" placeholder="Answer"></div><div class="answer-group"><label>Question 5</label><input class="ans-field" aria-label="Answer 1-5" placeholder="Answer"></div>
             
             
             
             </div>
-            <div class="bar"><span>खंड B: रिक्त स्थान भरिए</span><span>(5 Marks)</span>
+            <div class="section-bar"><span>खंड B: रिक्त स्थान भरिए</span><span>(5 Marks)</span>
             
             
             
             </div>
-            <div class="grid5"><label class="answerlabel">Q1<input class="field" aria-label="Answer 2-1" placeholder="Answer"></label><label class="answerlabel">Q2<input class="field" aria-label="Answer 2-2" placeholder="Answer"></label><label class="answerlabel">Q3<input class="field" aria-label="Answer 2-3" placeholder="Answer"></label><label class="answerlabel">Q4<input class="field" aria-label="Answer 2-4" placeholder="Answer"></label><label class="answerlabel">Q5<input class="field" aria-label="Answer 2-5" placeholder="Answer"></label>
+            <div class="answer-grid"><div class="answer-group"><label>Question 1</label><input class="ans-field" aria-label="Answer 2-1" placeholder="Answer"></div><div class="answer-group"><label>Question 2</label><input class="ans-field" aria-label="Answer 2-2" placeholder="Answer"></div><div class="answer-group"><label>Question 3</label><input class="ans-field" aria-label="Answer 2-3" placeholder="Answer"></div><div class="answer-group"><label>Question 4</label><input class="ans-field" aria-label="Answer 2-4" placeholder="Answer"></div><div class="answer-group"><label>Question 5</label><input class="ans-field" aria-label="Answer 2-5" placeholder="Answer"></div>
             
             
             
             </div>
-            <div class="bar"><span>खंड C: सही या गलत लिखिए</span><span>(5 Marks)</span>
+            <div class="section-bar"><span>खंड C: सही या गलत लिखिए</span><span>(5 Marks)</span>
             
             
             
             </div>
-            <div class="grid5"><label class="answerlabel">Q1<input class="field" aria-label="Answer 3-1" placeholder="Answer"></label><label class="answerlabel">Q2<input class="field" aria-label="Answer 3-2" placeholder="Answer"></label><label class="answerlabel">Q3<input class="field" aria-label="Answer 3-3" placeholder="Answer"></label><label class="answerlabel">Q4<input class="field" aria-label="Answer 3-4" placeholder="Answer"></label><label class="answerlabel">Q5<input class="field" aria-label="Answer 3-5" placeholder="Answer"></label>
+            <div class="answer-grid"><div class="answer-group"><label>Question 1</label><input class="ans-field" aria-label="Answer 3-1" placeholder="Answer"></div><div class="answer-group"><label>Question 2</label><input class="ans-field" aria-label="Answer 3-2" placeholder="Answer"></div><div class="answer-group"><label>Question 3</label><input class="ans-field" aria-label="Answer 3-3" placeholder="Answer"></div><div class="answer-group"><label>Question 4</label><input class="ans-field" aria-label="Answer 3-4" placeholder="Answer"></div><div class="answer-group"><label>Question 5</label><input class="ans-field" aria-label="Answer 3-5" placeholder="Answer"></div>
             
             
             
             </div>
-            <div class="bar"><span>खंड D: सही मिलान कीजिए</span><span>(5 Marks)</span>
+            <div class="section-bar"><span>खंड D: सही मिलान कीजिए</span><span>(5 Marks)</span>
             
             
             
             </div>
-            <div class="grid5"><label class="answerlabel">Q1<input class="field" aria-label="Answer 4-1" placeholder="Answer"></label><label class="answerlabel">Q2<input class="field" aria-label="Answer 4-2" placeholder="Answer"></label><label class="answerlabel">Q3<input class="field" aria-label="Answer 4-3" placeholder="Answer"></label><label class="answerlabel">Q4<input class="field" aria-label="Answer 4-4" placeholder="Answer"></label><label class="answerlabel">Q5<input class="field" aria-label="Answer 4-5" placeholder="Answer"></label>
+            <div class="answer-grid"><div class="answer-group"><label>Question 1</label><input class="ans-field" aria-label="Answer 4-1" placeholder="Answer"></div><div class="answer-group"><label>Question 2</label><input class="ans-field" aria-label="Answer 4-2" placeholder="Answer"></div><div class="answer-group"><label>Question 3</label><input class="ans-field" aria-label="Answer 4-3" placeholder="Answer"></div><div class="answer-group"><label>Question 4</label><input class="ans-field" aria-label="Answer 4-4" placeholder="Answer"></div><div class="answer-group"><label>Question 5</label><input class="ans-field" aria-label="Answer 4-5" placeholder="Answer"></div>
             
             
             
             </div>
-            <div class="bar"><span>खंड E: लघु उत्तरीय प्रश्न</span><span>(10 Marks)</span>
+            <div class="section-bar"><span>खंड E: लघु उत्तरीय प्रश्न</span><span>(10 Marks)</span>
             
             
             
             </div>
-            <div class="answerlabel">Q1. संज्ञा की परिभाषा लिखकर दो उदाहरण दीजिए।<textarea class="field" rows="3" placeholder="Write your answer..."></textarea>
+            <div class="answer-group"><label>Q1. संज्ञा की परिभाषा लिखकर दो उदाहरण दीजिए।</label><textarea class="ans-field" rows="3" placeholder="Write your answer..."></textarea></div>
+            <div class="answer-group"><label>Q2. इन शब्दों के विलोम लिखिए: नया, छोटा, ऊपर, सत्य।</label><textarea class="ans-field" rows="3" placeholder="Write your answer..."></textarea></div>
+            <div class="answer-group"><label>Q3. इन शब्दों के लिंग बदलिए: राजा, लड़का, शेर, बेटा।</label><textarea class="ans-field" rows="3" placeholder="Write your answer..."></textarea></div>
+            <div class="answer-group"><label>Q4. इन शब्दों के बहुवचन लिखिए: बच्चा, किताब, नदी, माला।</label><textarea class="ans-field" rows="3" placeholder="Write your answer..."></textarea></div>
+            <div class="answer-group"><label>Q5. इन शब्दों से वाक्य बनाइए: विद्यालय, मित्र।</label><textarea class="ans-field" rows="3" placeholder="Write your answer..."></textarea></div>
+            <div class="section-bar"><span>खंड F: दीर्घ उत्तरीय प्रश्न</span><span>(10 Marks)</span>
             
             
             
             </div>
-            <div class="answerlabel">Q2. इन शब्दों के विलोम लिखिए: नया, छोटा, ऊपर, सत्य।<textarea class="field" rows="3" placeholder="Write your answer..."></textarea>
-            
-            
-            
-            </div>
-            <div class="answerlabel">Q3. इन शब्दों के लिंग बदलिए: राजा, लड़का, शेर, बेटा।<textarea class="field" rows="3" placeholder="Write your answer..."></textarea>
-            
-            
-            
-            </div>
-            <div class="answerlabel">Q4. इन शब्दों के बहुवचन लिखिए: बच्चा, किताब, नदी, माला।<textarea class="field" rows="3" placeholder="Write your answer..."></textarea>
-            
-            
-            
-            </div>
-            <div class="answerlabel">Q5. इन शब्दों से वाक्य बनाइए: विद्यालय, मित्र।<textarea class="field" rows="3" placeholder="Write your answer..."></textarea>
-            
-            
-            
-            </div>
-            <div class="bar"><span>खंड F: दीर्घ उत्तरीय प्रश्न</span><span>(10 Marks)</span>
-            
-            
-            
-            </div>
-            <div class="answerlabel">Q1. ‘मेरा विद्यालय’ विषय पर पाँच वाक्य लिखिए।<textarea class="field" rows="5" placeholder="Write your answer..."></textarea>
-            
-            
-            
-            </div>
-            <div class="answerlabel">Q2. अनुच्छेद पढ़कर उत्तर दीजिए: “रवि प्रतिदिन सुबह जल्दी उठता है। वह अपने पौधों को पानी देता है। फिर वह विद्यालय जाता है।” (क) कौन जल्दी उठता है? (ख) रवि पौधों को क्या देता है? (ग) वह कहाँ जाता है? (घ) अनुच्छेद से एक संज्ञा लिखिए। (ङ) अनुच्छेद से एक क्रिया लिखिए।<textarea class="field" rows="5" placeholder="Write your answer..."></textarea>
-            
-            
-            
-            </div>
+            <div class="answer-group"><label>Q1. ‘मेरा विद्यालय’ विषय पर पाँच वाक्य लिखिए।</label><textarea class="ans-field" rows="5" placeholder="Write your answer..."></textarea></div>
+            <div class="answer-group"><label>Q2. अनुच्छेद पढ़कर उत्तर दीजिए: “रवि प्रतिदिन सुबह जल्दी उठता है। वह अपने पौधों को पानी देता है। फिर वह विद्यालय जाता है।” (क) कौन जल्दी उठता है? (ख) रवि पौधों को क्या देता है? (ग) वह कहाँ जाता है? (घ) अनुच्छेद से एक संज्ञा लिखिए। (ङ) अनुच्छेद से एक क्रिया लिखिए।</label><textarea class="ans-field" rows="5" placeholder="Write your answer..."></textarea></div>
             <div id="scoreBox" class="score-summary-box">
             </div>
-            <div class="printbar">
+            <div class="action-bar">
                 <button type="button" class="eval-btn">✓ उत्तर जाँचें (Check Score)
                 
                 
@@ -900,14 +870,14 @@
                 
                 
                 </button>
-                <button onclick="printPage()">Print Answer Sheet
+                <button class="print-btn" onclick="window.print()">Print Answer Sheet
                 
                 
                 
                 </button>
             </div>
         </main>
-        <script>function show(id,btn){document.querySelectorAll('.sheet').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));btn.classList.add('active')}function printPage(){const active=document.querySelector('.sheet.active');active.classList.add('print-target');window.print();active.classList.remove('print-target')}window.addEventListener('afterprint',()=>document.querySelectorAll('.print-target').forEach(x=>x.classList.remove('print-target')));
+        <script>function switchPage(pageId,button){document.querySelectorAll('.page-sheet').forEach(page=>page.classList.remove('active'));document.getElementById(pageId).classList.add('active');document.querySelectorAll('.tab-btn').forEach(tab=>tab.classList.remove('active'));button.classList.add('active')}
         
         
         
@@ -915,7 +885,7 @@
         <script id="auto-grading-script">
 (function() {
     const examConfig = {"out_name": "HINDI_GRAMMAR_TEST_GRADED.html", "pos_mark": 1.0, "neg_mark": 0.25, "short_pos": 2.0, "short_neg": 0.5, "long_pos": 5.0, "long_neg": 1.0, "obj_answers": [["a", "संज्ञा"], ["b", "सर्वनाम"], ["b", "बुरा"], ["b", "लड़कियाँ"], ["b", "क्रिया"], ["रात", "रात्रि"], ["पुस्तकें"], ["संज्ञा"], ["सर्वनाम"], ["।", "पूर्ण विराम", "|"], ["सही", "true", "t", "हाँ"], ["गलत", "false", "f", "नहीं"], ["सही", "true", "t", "हाँ"], ["गलत", "false", "f", "नहीं"], ["सही", "true", "t", "हाँ"], ["c"], ["d"], ["a"], ["b"], ["e"]], "subj_keywords": [["व्यक्ति", "वस्तु", "स्थान", "नाम", "संज्ञा", "राम", "दिल्ली", "किताब"], ["पुराना", "बड़ा", "नीचे", "असत्य", "झूठ"], ["रानी", "लड़की", "शेरनी", "बेटी"], ["बच्चे", "किताबें", "नदियाँ", "मालाएँ"], ["विद्यालय", "मित्र"], ["विद्यालय", "स्कूल", "शिक्षक", "पढ़ाई", "कक्षा"], ["रवि", "पानी", "विद्यालय", "पौधों", "उठता", "देता", "जाता"]]};
-    const containerId = "answers";
+    const containerId = "answer-page";
 
     window.checkAnswersAndScore = function() {
         const container = document.getElementById(containerId);
